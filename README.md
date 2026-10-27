@@ -5,7 +5,7 @@ Chinese version
 
 [![GitHub Pages](https://img.shields.io/badge/GitHub‑Pages-在线演示-green)]()
 
-✨ 纯前端单页面原型，**无后端服务，所有演示数据存储在浏览器 LocalStorage**。
+ 纯前端单页面原型，**无后端服务，所有演示数据存储在浏览器 LocalStorage**。
 
 ##  项目简介
 课语 CourseFlow 是面向培训、国际交流项目的轻量课程体验管理交互原型。
@@ -14,7 +14,13 @@ Chinese version
 > 本项目为实习期间制作的演示原型，**不可直接投入生产使用**。
 > 内置两种演示身份：课程管理员、学员，在浏览器内切换身份体验完整业务流程，无需账号密码。
 
-### ✨ 功能特性
+##  项目背景
+本原型为本人在**上海海关学院实习期间**完成的Demo。实习工作中发现，课程培训产生的评价问卷、签到记录、学员反馈等大量业务数据，大多依靠人工整理、统计与汇总，重复操作多、处理流程繁琐，容易出错且效率较低。
+
+为缓解人工处理的压力，我设计实现了 CourseFlow「课语」交互原型，将课程问卷生成、学员评价收集、签到管理、数据统计导出整套流程做原型化验证，用来探索一套轻量化的课程体验管理方案。
+> 注：本项目仅为前端交互演示原型，未对接实习单位内部真实业务系统，不包含任何真实业务涉密数据。
+
+###  功能特性
 -  课程管理：新建课程，问卷工坊可视化生成课程评价问卷
 -  课程评价：支持1‑5分评分题 + 开放式文字反馈，提交课程学习反馈
 -  定位签到：调用浏览器地理定位完成签到，同时提供模拟签到用于演示
@@ -65,6 +71,14 @@ It supports course evaluation questionnaires, location‑based check‑in, priva
 
 > This is an internship demo prototype. **Not ready for production use.**
 > Two built‑in roles: course administrator and student. Switch identities inside browser to test full workflow. No real account or password required.
+
+##  Background
+This prototype was developed during my internship at **Shanghai Customs College**. During the internship, I observed that large volumes of course‑evaluation forms, check‑in records and student feedback were mostly processed manually. Manual sorting and statistics brought heavy repetitive workload, low efficiency and potential human errors.
+
+To ease the pain points of manual work, I built the CourseFlow interactive prototype. It prototypes the full workflow including questionnaire generation, student feedback collection, attendance management and statistics export, exploring a lightweight solution for course‑experience management.
+
+> Note: This is only a frontend demo prototype. It is NOT connected to any internal business system of the internship organization, and contains no real confidential business data.
+
 
 ### Features
 -  Course management: create new courses, generate evaluation questionnaires with questionnaire builder
