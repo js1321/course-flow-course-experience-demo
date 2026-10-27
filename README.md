@@ -48,10 +48,6 @@ Chinese version
 ##  本地运行
 无需 Node / npm，零依赖。
 
-```bash
-# 克隆仓库
-git clone https://github.com/你的用户名/courseflow-demo.git
-cd courseflow-demo
 
 
 English Version
@@ -110,6 +106,4 @@ Example URL:
 ## Local Run
 No Node.js / npm required, zero dependencies.
 
-```bash
-git clone https://github.com/your‑username/courseflow-demo.git
-cd courseflow-demo
+
