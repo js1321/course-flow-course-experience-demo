@@ -2,13 +2,13 @@
 
 A multilingual course management prototype for training and international exchange programmes. Explore the same course as an administrator and a learner, from publishing a survey to exporting the results.
 
-**[English](#quick-start) · [中文](#中文介绍)** &nbsp; | &nbsp; [Download the demo](https://github.com/js1321/course-flow-course-experience-demo/archive/refs/heads/main.zip) · [View source](./CourseFlow-Demo.html)
+**[Try CourseFlow online](https://js1321.github.io/course-flow-course-experience-demo/?lang=en)** · **[在线体验](https://js1321.github.io/course-flow-course-experience-demo/?lang=zh)** · [Download ZIP](https://github.com/js1321/course-flow-course-experience-demo/archive/refs/heads/main.zip) · [View source](./CourseFlow-Demo.html)
 
 I built CourseFlow during my internship at Shanghai Customs College. Course feedback and attendance records often needed manual sorting before anyone could review the results. I wanted to see whether an administrator could collect both in one place and turn them into a usable report.
 
 ## Quick start
 
-1. Download and extract the ZIP, then open **CourseFlow-Demo.html** in a modern browser. The HTML file contains the interface, styles, JavaScript and sample data.
+1. [Open the live demo](https://js1321.github.io/course-flow-course-experience-demo/?lang=en) in a browser. For offline use, extract the ZIP and open **CourseFlow-Demo.html**.
 2. Use the language menu to choose **English, 简体中文, Español, Português or Français**. The initial language is Simplified Chinese. The browser remembers your selection.
 3. Choose an administrator or learner profile. You can switch roles in the same browser without creating an account.
 
@@ -37,7 +37,7 @@ I built CourseFlow during my internship at Shanghai Customs College. Course feed
 
 ### 本地体验
 
-下载并解压仓库，双击打开 **CourseFlow-Demo.html**。页面支持简体中文、英语、西班牙语、葡萄牙语和法语。切换界面语言时，已经输入的反馈会保留原文。
+[直接在线体验课语](https://js1321.github.io/course-flow-course-experience-demo/?lang=zh)，也可下载并解压仓库，双击 **CourseFlow-Demo.html** 离线运行。页面支持简体中文、英语、西班牙语、葡萄牙语和法语。切换界面语言时，已经输入的反馈会保留原文。
 
 1. 以管理员身份进入，创建课程，在问卷工坊生成并编辑评价问卷，然后发布。
 2. 新建签到活动，设置签到时间、地点和允许半径。
